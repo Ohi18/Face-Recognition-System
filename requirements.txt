@@ -1,0 +1,23 @@
+
+# Face Recognition System
+
+# Image processing
+numpy
+opencv-contrib-python
+Pillow
+
+# Face recognition models
+deepface
+insightface
+onnxruntime
+
+# Machine learning
+scikit-learn
+
+# Data handling and visualization
+pandas
+matplotlib
+seaborn
+
+# Notebook support
+jupyter
